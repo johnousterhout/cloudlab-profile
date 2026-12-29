@@ -28,7 +28,8 @@ pc.defineParameter("num_nodes", "Number of nodes to use.<br> Check cluster avail
 # The possible set of base disk-images that this cluster can be booted with.
 # The second field of every tuple is what is displayed on the cloudlab
 # dashboard.
-images = [ ("homa6178", "Ubuntu 24 with 6.17.8 kernel"),
+images = [ ("homa7311", "Ubuntu 24 with 7.3.11 kernel"),
+           ("homa6178", "Ubuntu 24 with 6.17.8 kernel"),
            ("homa6139", "Ubuntu 24 with 6.13.9 kernel"),
            ("net-next", "Ubuntu 22 with net-next kernel"),
            ("homa6106", "Ubuntu 22 with 6.10.6 kernel"),
@@ -37,6 +38,7 @@ images = [ ("homa6178", "Ubuntu 24 with 6.17.8 kernel"),
            ("Ubuntu 22", "Ubuntu 22"),
            ("Ubuntu 20.04", "Ubuntu 20.04") ]
 imageUrns = {}
+imageUrns["homa7311"] = "urn:publicid:IDN+utah.cloudlab.us+image+homa-PG0:homa7311"
 imageUrns["homa6178"] = "urn:publicid:IDN+utah.cloudlab.us+image+homa-PG0:homa6178"
 imageUrns["homa6139"] = "urn:publicid:IDN+utah.cloudlab.us+image+homa-PG0:homa6139"
 imageUrns["net-next"] = "urn:publicid:IDN+utah.cloudlab.us+image+homa-PG0:net-next"
